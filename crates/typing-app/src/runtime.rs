@@ -206,6 +206,7 @@ struct App {
     unsaved: BTreeMap<String, (SessionRecord, serde_json::Value)>,
     save_ops: BTreeMap<u64, String>,
     retry_at: Instant,
+    #[cfg(unix)]
     suspend_requested: bool,
     record_error: Option<String>,
     seed: u64,
@@ -267,6 +268,7 @@ impl App {
             unsaved: BTreeMap::new(),
             save_ops: BTreeMap::new(),
             retry_at: Instant::now(),
+            #[cfg(unix)]
             suspend_requested: false,
             record_error: None,
             seed: unix_seconds() as u64,
