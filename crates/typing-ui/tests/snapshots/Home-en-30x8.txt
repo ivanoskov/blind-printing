@@ -1,0 +1,8 @@
+Typing trainer                
+› Start test                  
+  Lessons                     
+  Adaptive practice           
+  Custom text                 
+  History                     
+  Personal records            
+↑↓ · Enter · Esc              

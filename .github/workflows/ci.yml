@@ -1,0 +1,66 @@
+name: Rust CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        toolchain: [stable, '1.88.0']
+    runs-on: ${{ matrix.os }}
+    env:
+      RUSTUP_TOOLCHAIN: ${{ matrix.toolchain }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: ${{ matrix.toolchain }}
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.os }}-${{ matrix.toolchain }}
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - name: Test
+        run: cargo test --workspace --locked
+      - name: Build release
+        run: cargo build --workspace --release --locked
+      - name: CLI smoke (Unix)
+        if: runner.os != 'Windows'
+        run: |
+          target/release/typing --version
+          target/release/typing --help
+          target/release/typing doctor
+      - name: CLI smoke (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          .\target\release\typing.exe --version
+          .\target\release\typing.exe --help
+          .\target\release\typing.exe doctor
+      - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
+        with:
+          python-version: '3.12'
+      - name: Unix PTY acceptance
+        if: runner.os != 'Windows'
+        run: python tests/scripts/pty_smoke.py --binary target/release/typing
+      - name: Source installer smoke (Unix)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          ./install.sh --no-build --prefix "$RUNNER_TEMP/typing-install"
+          "$RUNNER_TEMP/typing-install/bin/typing" --version
+      - uses: actions/upload-artifact@v4
+        if: matrix.toolchain == 'stable' && github.event_name == 'push'
+        with:
+          name: typing-${{ runner.os }}-${{ runner.arch }}
+          path: |
+            target/release/typing
+            target/release/typing.exe
+          if-no-files-found: error

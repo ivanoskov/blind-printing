@@ -1,0 +1,24 @@
+┌─BLIND PRINTING───────────────────────────────────────────────────────────────┐
+│                                                                              │
+│  Réglages · Ada · en / qwerty                                                │
+│                                                                              │
+│  › Langue de l’interface: fr                                                 │
+│    Langue du texte: en                                                       │
+│    Disposition du clavier: qwerty                                            │
+│    Durée (secondes): 60                                                      │
+│    Nombre de mots: 25                                                        │
+│    Sans correction: Non                                                      │
+│    Espace final requis: Oui                                                  │
+│    Affichage du texte: Lignes                                                │
+│    Position du curseur (%): 50.0                                             │
+│    Forme du curseur: Barre                                                   │
+│    Clignotement du curseur: Désactivée                                       │
+│    Thème: Sombre                                                             │
+│    Inverser les couleurs: Non                                                │
+│    Monochrome: Non                                                           │
+│    Mode concentration: Non                                                   │
+│    Saisie séparée: Non                                                       │
+│                                                                              │
+│  Gauche/droite modifient ; Entrée saisit un nombre                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘

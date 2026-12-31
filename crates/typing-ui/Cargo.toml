@@ -1,0 +1,22 @@
+[package]
+name = "typing-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+unicode-segmentation.workspace = true
+unicode-width.workspace = true
+typing-core = { path = "../typing-core" }
+
+[dev-dependencies]
+tempfile.workspace = true
+proptest.workspace = true

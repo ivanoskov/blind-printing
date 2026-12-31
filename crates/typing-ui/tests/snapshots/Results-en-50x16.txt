@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Result                                        │
+│  ┌─Correct speed─────┐  ┌─Accuracy──────────┐  │
+│  │52.3 WPM           │  │94.40%             │  │
+│  │261.5 CPM          │  │Raw speed: 56.0 WPM│  │
+│  └───────────────────┘  └───────────────────┘  │
+│  words25 · fr / azerty                         │
+│  Substitutions: 2 · Extra characters: 1 · Omi  │
+│  ssions: 3                                     │
+│                                                │
+│  › Retry                                       │
+│    Home                                        │
+│  Controls: arrows, Enter, Esc                  │
+│                                                │
+└────────────────────────────────────────────────┘

@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Settings                                      │
+│  › UI language: en                             │
+│    Content language: en                        │
+│    Keyboard layout: qwerty                     │
+│    Duration (seconds): 60                      │
+│    Word count: 25                              │
+│    No backtracking: Off                        │
+│    Final space required: On                    │
+│    Text view: Rows                             │
+│    Tape cursor offset (%): 50.0                │
+│    Cursor shape: bar                           │
+│  Left/right change; Enter edits numbers        │
+│                                                │
+└────────────────────────────────────────────────┘

@@ -1,0 +1,37 @@
+[package]
+name = "typing-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+directories.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tracing-appender.workspace = true
+ctrlc.workspace = true
+crossterm.workspace = true
+ratatui.workspace = true
+uuid.workspace = true
+typing-core = { path = "../typing-core" }
+typing-ui = { path = "../typing-ui" }
+typing-store = { path = "../typing-store" }
+
+[[bin]]
+name = "typing"
+path = "src/main.rs"
+
+[dev-dependencies]
+tempfile.workspace = true
+proptest.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+signal-hook.workspace = true
+nix.workspace = true

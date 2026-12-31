@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "spec": {
+    "mode": "Text",
+    "language": "English",
+    "layout": "Qwerty",
+    "preset": "Words",
+    "rules": {
+      "allow_corrections": true,
+      "require_final_space": true,
+      "strict": false
+    },
+    "seed": 42,
+    "lesson": null
+  },
+  "target": "cat",
+  "events": [
+    {
+      "at_us": 0,
+      "action": {
+        "Text": "x"
+      }
+    },
+    {
+      "at_us": 100000,
+      "action": "Backspace"
+    },
+    {
+      "at_us": 200000,
+      "action": {
+        "Text": "cat"
+      }
+    },
+    {
+      "at_us": 1000000,
+      "action": {
+        "Text": " "
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Résultat                      
+┌─Vitesse corr  ┌─Précision──┐
+│52.3 WPM    │  │94.40%      │
+│261.5 CPM   │  │Vitesse brut│
+                              
+› Réessayer                   
+  Accueil                     
+PgUp/PgDn · Esc               

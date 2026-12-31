@@ -1,28 +1,26 @@
-CXX = g++
-CXXFLAGS = -Wall -Wextra -std=c++17 -D_XOPEN_SOURCE_EXTENDED
-LDFLAGS = -lncursesw -lstdc++fs
+CARGO ?= cargo
+PYTHON ?= python3
+PREFIX ?= $(HOME)/.local
+TARGET_DIR ?= $(if $(CARGO_TARGET_DIR),$(CARGO_TARGET_DIR),target)
 
-SRC_DIR = src
-BUILD_DIR = build
-DATA_DIR = data
-
-SOURCES = $(wildcard $(SRC_DIR)/*.cpp)
-OBJECTS = $(SOURCES:$(SRC_DIR)/%.cpp=$(BUILD_DIR)/%.o)
-TARGET = typing
-
-.PHONY: all clean setup
-
-all: setup $(BUILD_DIR)/$(TARGET)
-
-setup:
-	@mkdir -p $(BUILD_DIR)
-
-$(BUILD_DIR)/$(TARGET): $(OBJECTS)
-	$(CXX) $(OBJECTS) -o $@ $(LDFLAGS)
-
-$(BUILD_DIR)/%.o: $(SRC_DIR)/%.cpp
-	@mkdir -p $(BUILD_DIR)
-	$(CXX) $(CXXFLAGS) -c $< -o $@
-
+.PHONY: all release debug test fmt clippy check pty doctor install clean
+all: release
+release:
+	$(CARGO) build --workspace --release --locked
+debug:
+	$(CARGO) build --workspace --locked
+test:
+	$(CARGO) test --workspace --locked
+fmt:
+	$(CARGO) fmt --all -- --check
+clippy:
+	$(CARGO) clippy --workspace --all-targets --locked -- -D warnings
+check: fmt clippy test
+pty: debug
+	$(PYTHON) tests/scripts/pty_smoke.py --binary "$(TARGET_DIR)/debug/typing"
+doctor: debug
+	"$(TARGET_DIR)/debug/typing" doctor
+install: release
+	PREFIX="$(PREFIX)" ./install.sh --no-build
 clean:
-	rm -rf $(BUILD_DIR) 
+	$(CARGO) clean

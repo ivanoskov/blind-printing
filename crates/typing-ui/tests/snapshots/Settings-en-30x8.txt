@@ -1,0 +1,8 @@
+Settings                      
+› UI language: en             
+  Content language: en        
+  Keyboard layout: qwerty     
+  Duration (seconds): 60      
+  Word count: 25              
+  No backtracking: Off        
+←→ · Enter · Esc              

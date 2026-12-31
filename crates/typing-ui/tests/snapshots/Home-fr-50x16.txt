@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Entraînement de frappe                        │
+│  › Commencer un test                           │
+│    Leçons                                      │
+│    Pratique adaptative                         │
+│    Texte personnel                             │
+│    Historique                                  │
+│    Records personnels                          │
+│    Réglages                                    │
+│    Profils                                     │
+│    Aide                                        │
+│    Quitter                                     │
+│  Commandes : flèches, Entrée, Échap            │
+│                                                │
+└────────────────────────────────────────────────┘

@@ -1,1 +1,10 @@
-build/
+/target/
+/build/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+/typing-export.json
+/typing-replay.json
+/pty-captures/
+/stats/

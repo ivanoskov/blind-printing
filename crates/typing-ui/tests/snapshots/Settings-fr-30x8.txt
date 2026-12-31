@@ -1,0 +1,8 @@
+Réglages                      
+› Langue de l’interface: fr   
+  Langue du texte: en         
+  Disposition du clavier: qwer
+ty                            
+  Durée (secondes): 60        
+  Nombre de mots: 25          
+←→ · Enter · Esc              

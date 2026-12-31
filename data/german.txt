@@ -1,0 +1,55 @@
+Software hilft Menschen bei echten Alltagsproblemen.
+Eine klare Oberflaeche spart Zeit fuer Nutzer und Teams.
+Zuverlaessige Backups schuetzen Arbeit bei Ausfaellen.
+Cloud Dienste erleichtern Zusammenarbeit ueber Standorte hinweg.
+Gute Dokumentation beschleunigt den Einstieg neuer Kolleginnen und Kollegen.
+Versionskontrolle macht die Projekthistorie nachvollziehbar.
+Kleine Releases senken Risiko und verbessern Feedback.
+Automatisierung entfernt wiederholte Aufgaben aus dem Alltag.
+Fruehes Testen findet Fehler vor dem Produktivbetrieb.
+Monitoring zeigt wie Systeme unter Last reagieren.
+Aussagekraeftige Logs vereinfachen die Analyse von Stoerungen.
+Stabile APIs erlauben Weiterentwicklung ohne Client Brueche.
+Code Reviews verbessern Qualitaet und teilen Wissen.
+Lesbarer Code erleichtert spaetere Anpassungen.
+Einfache Architektur ist langfristig besser wartbar.
+Sicherheitsupdates sollten ohne Verzoegerung eingespielt werden.
+Starke Passwoerter und Zwei Faktor Schutz sichern Konten.
+Barrierearmes Design beruecksichtigt unterschiedliche Beduerfnisse.
+Schneller Start verbessert den ersten Eindruck.
+Performance Optimierung sollte am Nutzererlebnis ausgerichtet sein.
+Datenvalidierung verhindert viele vermeidbare Fehler.
+Feature Flags erlauben Experimente mit geringerem Risiko.
+Metriken helfen bei Prioritaeten auf Basis von Fakten.
+Ein ruhiger Incident Prozess reduziert Verwirrung.
+Rollback Plaene gehoeren zu verantwortungsvollen Releases.
+Plattformuebergreifende Tools erhoehen Team Flexibilitaet.
+Suchqualitaet wird mit wachsender Datenmenge wichtiger.
+Caching beschleunigt haeufige Anfragen.
+Klare Benennungen machen Code sicherer lesbar.
+Gute Standardwerte reduzieren Einrichtungsaufwand.
+Regelmaessige Dependency Updates vermeiden Ueberraschungen.
+Offene Standards verbessern Interoperabilitaet.
+Datenschutz ab Designbeginn schafft langfristiges Vertrauen.
+Fehlermeldungen sollten den naechsten Schritt erklaeren.
+Mobile taugliche Ablaeufe unterstuetzen moderne Teams.
+Technische Schulden aktiv zu steuern erhaelt Momentum.
+Datenmigrationen sollten rueckgaengig planbar sein.
+Eine stabile Build Pipeline ermoeglicht haeufige Auslieferung.
+Gemeinsame Coding Regeln senken Team Reibung.
+Produktanalyse sollte Einwilligung respektieren.
+Graceful Degradation haelt Kernfunktionen verfuegbar.
+Tastaturkuerzel steigern Produktivitaet erfahrener Nutzer.
+API Rate Limits schuetzen Plattformstabilitaet.
+Onboarding Checklisten geben neuen Mitarbeitenden Sicherheit.
+Observability verbindet Logs Metriken und Traces.
+Lokale Entwicklung sollte Produktion moeglichst aehnlich sein.
+Sauberes Herunterfahren verhindert Datenverlust bei Deployments.
+Retries brauchen Backoff um Ueberlast zu vermeiden.
+Hintergrundjobs sollten nach Moeglichkeit idempotent sein.
+Release Notes machen Fortschritt transparent.
+Klare Verantwortungen beschleunigen Entscheidungen.
+Inklusive Kommunikation staerkt verteilte Zusammenarbeit.
+Sichere Voreinstellungen sind besser als optionale Sicherheit.
+Kurze Feedbackzyklen verbessern technische Qualitaet.
+Eine verlaessliche Roadmap erleichtert Team Abstimmung.

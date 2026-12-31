@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Leçons                                        │
+│  Progression 12/36                             │
+│                                                │
+│  › Leçon 1 · F J U É Ü · 0/3                   │
+│                                                │
+│    Leçon 2 · F J U É Ü · 1/3                   │
+│                                                │
+│    Leçon 3 · F J U É Ü · 2/3                   │
+│                                                │
+│    Leçon 4 · F J U É Ü · 0/3 · Verrouillé      │
+│                                                │
+│  Commandes : flèches, Entrée, Échap            │
+│                                                │
+└────────────────────────────────────────────────┘

@@ -1,0 +1,8 @@
+Result                        
+┌─Correct spee  ┌─Accuracy───┐
+│52.3 WPM    │  │94.40%      │
+│261.5 CPM   │  │Raw speed: 5│
+                              
+› Retry                       
+  Home                        
+PgUp/PgDn · Esc               

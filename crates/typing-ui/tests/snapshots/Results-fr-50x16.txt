@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Résultat                                      │
+│  ┌─Vitesse correcte──┐  ┌─Précision─────────┐  │
+│  │52.3 WPM           │  │94.40%             │  │
+│  │261.5 CPM          │  │Vitesse brute: 56.0│  │
+│  └───────────────────┘  │ WPM               │  │
+│                         └───────────────────┘  │
+│  words25 · fr / azerty                         │
+│  Substitutions: 2 · Caractères en trop: 1 · O  │
+│                                                │
+│  › Réessayer                                   │
+│    Accueil                                     │
+│  Commandes : flèches, Entrée, Échap            │
+│                                                │
+└────────────────────────────────────────────────┘

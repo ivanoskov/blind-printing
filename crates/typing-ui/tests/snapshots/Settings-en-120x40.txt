@@ -1,0 +1,40 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                  ┌─BLIND PRINTING───────────────────────────────────────────────────────────────────┐                  
+                  │                                                                                  │                  
+                  │  Settings · Ada · en / qwerty                                                    │                  
+                  │                                                                                  │                  
+                  │  › UI language: en                                                               │                  
+                  │    Content language: en                                                          │                  
+                  │    Keyboard layout: qwerty                                                       │                  
+                  │    Duration (seconds): 60                                                        │                  
+                  │    Word count: 25                                                                │                  
+                  │    No backtracking: Off                                                          │                  
+                  │    Final space required: On                                                      │                  
+                  │    Text view: Rows                                                               │                  
+                  │    Tape cursor offset (%): 50.0                                                  │                  
+                  │    Cursor shape: bar                                                             │                  
+                  │    Cursor animation: off                                                         │                  
+                  │    Theme: dark                                                                   │                  
+                  │    Invert colors: Off                                                            │                  
+                  │    Monochrome: Off                                                               │                  
+                  │    Focus mode: Off                                                               │                  
+                  │    Separate input: Off                                                           │                  
+                  │    Hide extra characters: Off                                                    │                  
+                  │    High contrast: Off                                                            │                  
+                  │                                                                                  │                  
+                  │  Left/right change; Enter edits numbers                                          │                  
+                  │                                                                                  │                  
+                  └──────────────────────────────────────────────────────────────────────────────────┘                  
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        

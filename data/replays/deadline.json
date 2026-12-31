@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "mode": {
+      "Time": {
+        "seconds": 1
+      }
+    },
+    "language": "English",
+    "layout": "Qwerty",
+    "preset": "Words",
+    "rules": {
+      "allow_corrections": true,
+      "require_final_space": true,
+      "strict": false
+    },
+    "seed": 42,
+    "lesson": null
+  },
+  "target": "one two",
+  "events": [
+    {
+      "at_us": 0,
+      "action": {
+        "Text": "o"
+      }
+    },
+    {
+      "at_us": 1000000,
+      "action": "Tick"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Offline content
+The five word lists and fifty prepared practice paragraphs are original bundled practice content written for this project, under the project license. No downloaded corpus or network fetch is required. Accents and case are preserved. Courses are generated independently for each keyboard layout; finger labels are teaching recommendations, never physical-key detection. Adaptive scoring is a transparent product heuristic, not a claim of proven pedagogical effectiveness.

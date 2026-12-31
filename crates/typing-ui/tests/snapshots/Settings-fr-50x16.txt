@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Réglages                                      │
+│  › Langue de l’interface: fr                   │
+│    Langue du texte: en                         │
+│    Disposition du clavier: qwerty              │
+│    Durée (secondes): 60                        │
+│    Nombre de mots: 25                          │
+│    Sans correction: Non                        │
+│    Espace final requis: Oui                    │
+│    Affichage du texte: Lignes                  │
+│    Position du curseur (%): 50.0               │
+│  Gauche/droite modifient ; Entrée saisit un n  │
+│  ombre                                         │
+│                                                │
+└────────────────────────────────────────────────┘

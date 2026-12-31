@@ -1,0 +1,16 @@
+┌─BLIND PRINTING─────────────────────────────────┐
+│                                                │
+│  Typing trainer                                │
+│  › Start test                                  │
+│    Lessons                                     │
+│    Adaptive practice                           │
+│    Custom text                                 │
+│    History                                     │
+│    Personal records                            │
+│    Settings                                    │
+│    Profiles                                    │
+│    Help                                        │
+│    Quit                                        │
+│  Controls: arrows, Enter, Esc                  │
+│                                                │
+└────────────────────────────────────────────────┘
