@@ -922,22 +922,26 @@ fn restore_terminal() {
 }
 
 fn terminal_disconnected() -> bool {
-    if !io::stdin().is_terminal() {
-        return true;
-    }
     #[cfg(unix)]
     {
         use nix::poll::{PollFd, PollFlags, PollTimeout, poll};
         use std::os::fd::AsFd;
         let stdin = io::stdin();
+        if !stdin.is_terminal() {
+            return true;
+        }
         let mut fds = [PollFd::new(stdin.as_fd(), PollFlags::empty())];
         if poll(&mut fds, PollTimeout::ZERO).is_ok() {
             return fds[0].revents().is_some_and(|flags| {
                 flags.intersects(PollFlags::POLLHUP | PollFlags::POLLERR | PollFlags::POLLNVAL)
             });
         }
+        false
     }
-    false
+    #[cfg(not(unix))]
+    {
+        !io::stdin().is_terminal()
+    }
 }
 
 struct InputPump {
